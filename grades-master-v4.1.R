@@ -14,12 +14,13 @@ library(readr)
 # ----------- SET WORKING DIRECTORY -----------
 #
 # FOR:  setting working directory for script; should contain these scripts
-setwd("/Users/jason.miller/Library/CloudStorage/OneDrive-CSUCI/_WORK/TEACH - Present/_Fall 2025/MATH 151/grades M151F25")
+#setwd("/Users/jason.miller/Library/CloudStorage/OneDrive-CSUCI/_WORK/TEACH - Present/_Fall 2025/MATH 151/grades M151F25")
+setwd("~/Documents/Mastery-Grading-Tools")
 
 # ----------- SET OUTPUT DIRECTORY FOR REPORTS -----------
 #
 # FOR:  create.gradereports function; PATH to directory into which reports should be written
-output_dir = "/Users/jason.miller/Library/CloudStorage/OneDrive-CSUCI/_WORK/TEACH - Present/_Fall 2025/MATH 151/grades M151F25/reports-1219/"
+output_dir = "~/"
 MG_output_dir = output_dir
 
 # ----------- SET LEARNING TARGET ORDER -----------
@@ -63,7 +64,7 @@ dg <- read.csv("grades.csv",comment="%")
 ##-----------------------------------------------------------------------------
 # ----------- PROCESS DATA ----------------------------------------------------
 #
-source("./grades-engine-v4.4.R", echo=TRUE)
+source("./grades-engine-v4.11.R", echo=TRUE)
 
 ##-----------------------------------------------------------------------------
 # ----------- GENERATE GRADE REPORTS ------------------------------------------

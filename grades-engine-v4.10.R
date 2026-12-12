@@ -81,7 +81,7 @@ assessment.dates<-function(x, year){
 
 # creates reports for a vector of student names using explicit R Markdown parameters
 create.gradereports<-function(x,
-                              report_file = "./report scripting/report_script-v4.4.Rmd"){
+                              report_file = "./report scripting/report_script-v4.5.Rmd"){
   if (anyNA(x) || any(!x %in% studentlist)) {
     stop("Unknown or missing student identifier in report request.")
   }
